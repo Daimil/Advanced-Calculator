@@ -1,0 +1,43 @@
+{
+  "name": "AdvaCalc — Advanced Calculator",
+  "short_name": "AdvaCalc",
+  "description": "A beautiful all-in-one calculator with basic arithmetic and advanced calculation categories.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1020",
+  "theme_color": "#5d67f1",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Basic Calculator",
+      "short_name": "Basic",
+      "url": "./#basicView",
+      "icons": [
+        { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+      ]
+    },
+    {
+      "name": "Advanced Tools",
+      "short_name": "Advanced",
+      "url": "./#advancedView",
+      "icons": [
+        { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+      ]
+    }
+  ]
+}
